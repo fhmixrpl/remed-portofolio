@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Sekolah</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #2563eb;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid white;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    nav {
+      background: #1e40af;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #2563eb;
+      margin-bottom: 15px;
+    }
+
+    .card {
+      background: #f9fafb;
+      padding: 15px;
+      border-left: 5px solid #2563eb;
+      margin-bottom: 15px;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1e40af;
+      color: white;
+      margin-top: 30px;
+    }
+      .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .skill {
+      background: #2563eb;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 18px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #1e40af;
+    }
+
+</style>
+</head>
+<body>
+
+  <header>
+    <img src="foto.jpg" alt="Foto Profil">
+    <h1>Portofolio Sekolah</h1>
+    <p>M Fahmi Tamam | SMKN 1 Gedong Tataan</p>
+  </header>
+
+  <nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#prestasi">Prestasi</a>
+    <a href="#kontak">Kontak</a>
+    <a href="#galeri">Galeri</a>
+  </nav>
+
+  <section id="tentang">
+    <h2>Tentang Saya</h2>
+    <p>
+               Halo, Saya adalah siswa SMKN 1 Gedong Tataan jurusan Rekayasa Perangkat Lunak ( RPL ) yang tertarik pada pengembangan web dan design. Senang mempelajari teknologi baru serta terbiasa bekerja dalam tim maupun secara mandiri. Saat ini saya fokus mengembangkan full-stack development dan membangun project yang bermanafaat bagi pengguna
+    </p>
+      <h2>Keahlian</h2>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">PHP</div>
+      <div class="skill">Desain</div>
+    </div>
+
+    <a href="#kontak" class="btn">Hubungi Saya</a>
+  </section>
+
+  <section id="prestasi">
+    <h2>Prestasi</h2>
+
+    <div class="card">
+      <h3>Prestasi</h3>
+      <p>Juara 1 lomba kompetensi siswa ( LKS ) Technology Web Design Tingkat Kabupaten Pesawaran Tahun 2026</p>
+    </div>
+  </section>
+
+  <section id="galeri">
+    <h2>Galeri Kegiatan</h2>
+
+    <div class="gallery">
+      <img src="" alt="Galeri 1">
+      <img src="" alt="Galeri 2">
+      <img src="" alt="Galeri 3">
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <p>Email : emailkamu@gmail.com</p>
+    <p>Instagram : @usernamekamu</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Portofolio Sekolah</p>
+  </footer>
+
+</body>
+</html>
